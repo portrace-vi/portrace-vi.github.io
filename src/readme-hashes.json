@@ -81,9 +81,9 @@
  },
  "ivall/xcl": {
   "baseline": false,
-  "changed_at": "2026-11-28T04:01:56Z",
+  "changed_at": "2026-11-28T21:06:50Z",
   "releases": [],
-  "sha": "9796c127983774034f595677c890ff768c207ede3731ef2bcb3669ffea7d4a5a",
+  "sha": "45cc9d934212e949cce7ae4f8548492fc75acf7d428f33b294d289b6f315436a",
   "signals": [
    "<img src=\"assets/readme/status.svg\" width=\"100%\" alt=\"A newer retail game, about 60 % of the way to playable (estimate): ~4 s to its first frame, 30 fps in its menus, ~5 fps in its 3D world, 100 % of its shaders translate\">",
    "Minecraft Preview<br><sub>Microsoft.MinecraftBeta 1.18.3064.0</sub> ✅&nbsp;playable fully playable –",
@@ -93,6 +93,9 @@
    "to skip startup preparation, or XCL_PREPARE_GRAPHICS=0 to skip optional graphics history.",
    "With XCL_DRED=1, a D3D12 device removal logs GPU breadcrumbs in xcl.log.",
    "null if its format cannot be decoded. Intermediate render-target dumps do not update it.",
+   "each render target and the depth buffer drawn into (draws ran / stand-in / PC / skipped) and dumps",
+   "them, with render targets and root arguments), resources.jsonl, pipelines.jsonl, the pipelines'",
+   "most GPU time per frame (D3D12.X: GPU times: lines); the times are coarse, fine for ranking.",
    "A coarse sample can miss detail; a non-dark sample does not establish correct rendering or gameplay."
   ]
  },
