@@ -81,9 +81,9 @@
  },
  "ivall/xcl": {
   "baseline": false,
-  "changed_at": "2026-11-28T21:06:50Z",
+  "changed_at": "2026-11-29T02:22:05Z",
   "releases": [],
-  "sha": "45cc9d934212e949cce7ae4f8548492fc75acf7d428f33b294d289b6f315436a",
+  "sha": "27f00dc592472e1ff53e197ae5667d7497ca47272192f7da172cdab6cb68ba75",
   "signals": [
    "<img src=\"assets/readme/status.svg\" width=\"100%\" alt=\"A newer retail game, about 60 % of the way to playable (estimate): ~4 s to its first frame, 30 fps in its menus, ~5 fps in its 3D world, 100 % of its shaders translate\">",
    "Minecraft Preview<br><sub>Microsoft.MinecraftBeta 1.18.3064.0</sub> ✅&nbsp;playable fully playable –",
