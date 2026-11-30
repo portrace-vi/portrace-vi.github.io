@@ -50,17 +50,18 @@
  },
  "R0Y00/Xbox2Windows": {
   "baseline": false,
-  "changed_at": "2026-11-29T18:55:47Z",
+  "changed_at": "2026-11-30T09:17:09Z",
   "releases": [
    "gpu-check-v0.1.0"
   ],
-  "sha": "392bec737a00267aeb5fc2ca6671f8809eac05e5ae53b64fa79ec6f5cf132f14",
+  "sha": "7d27b6d5ceac2c58f9a5c2346a2921fc1bc7f1fd115e47c7eaafeb54a46e0077",
   "signals": [
    "Startup. On an RTX 4060 Laptop, a modified diagnostic EXE with automatic assertion continuation played the intro, displayed readable setup text and reached loading. Startup of the original EXE, main-menu navigation and gameplay remain unver",
    "x64 programs from PE entry A two-record archive reader runs with blast 1.3 decompression under Windows, the PE mapper and the recompiled build. The three agree on output bytes, callback order, completed records, allocations, releases and ex",
    "Raster draw from PE entry The shim-startup EXE reuses one D3D12 texture across three 64×64 draws, including a partial compute update and a pipeline change. Native, mapped and recompiled runs match all 16,384 RGBA bytes per frame. A skipped ",
    "Two shadow submissions from PE entry A source-built EXE creates its device through the Xbox shim, chooses each shadow-map slot, and submits and waits for each frame through the fixture provider. Native, mapped and AOT runs compare both colo",
    "Zig cache. The two Zig fixtures are built by python -m ziglang build-exe. If that step stops the build with error: AccessDenied, point both Zig caches at writable directories before configuring: $env:ZIG_GLOBAL_CACHE_DIR = 'out/zig-global' ",
+   "Injected D3D overlays. Tools that inject into every process, such as an on-screen overlay or a modding host's hook, load dxgi.dll before a test can attribute the load. xmem_shim_exports then reports Desktop xmem.dll exports: FAIL although x",
    "[Cached indirect mesh with a depth-only pixel stage](docs/experiments.md#gpu-written-indirect-mesh-dispatch-arguments) ctest --preset release --no-tests=error -R '^startup_indirect_mesh_cache_' -V",
    "[Cached mesh draw with two queue writers](docs/experiments.md#cached-mesh-draw-with-two-queue-writers) ctest --preset release --no-tests=error -R '^startup_indirect_mesh_lease_(warp\\ hardware)_dual' -V",
    "[Experimental startup stand-ins and debugger (trap-by-default DLLs)](docs/startup-runtime.md) ctest --preset release --no-tests=error -R '^startup_stubs$' -V",
@@ -81,9 +82,9 @@
  },
  "ivall/xcl": {
   "baseline": false,
-  "changed_at": "2026-11-30T00:56:54Z",
+  "changed_at": "2026-11-30T09:17:09Z",
   "releases": [],
-  "sha": "5fe88663a989b7745d0bd2dfdd0e422ae1d2d58b38aac7ced7ce137ce8a4cbd9",
+  "sha": "c97e51510e7a3aa3388437b5f8be0c3cd85618f9ac38ccf452c0a813957d4cf3",
   "signals": [
    "<img src=\"assets/readme/status.svg\" width=\"100%\" alt=\"A newer retail game, about 60 % of the way to playable (estimate): ~4 s to its first frame, 30 fps in its menus, ~5 fps in its 3D world, 100 % of its shaders translate\">",
    "Minecraft Preview<br><sub>Microsoft.MinecraftBeta 1.18.3064.0</sub> ✅&nbsp;playable fully playable –",
@@ -91,6 +92,7 @@
    "A newer retail game 🚧 its 3D world loads and is visible, with some graphical artifacts; runs at ~5 fps there; on AMD GPUs use the [amd-dev](https://github.com/xcl-dev/xcl/tree/amd-dev) branch unstable; some graphical artifacts",
    "D3D12.X graphics ✅ device, resources and heaps (also placed in title memory), pipelines; the title's graphics command lists – draws, indirect draws, graphics root arguments, barriers, copies, clears – and command lists recorded by console c",
    "to skip startup preparation, or XCL_PREPARE_GRAPHICS=0 to skip optional graphics history.",
+   "or the driver rejects it, XCL builds the split pieces. Startup preparation builds that whole",
    "With XCL_DRED=1, a D3D12 device removal logs GPU breadcrumbs in xcl.log.",
    "null if its format cannot be decoded. Intermediate render-target dumps do not update it.",
    "each render target and the depth buffer drawn into (draws ran / stand-in / PC / skipped) and dumps",
