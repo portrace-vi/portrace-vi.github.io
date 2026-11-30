@@ -81,14 +81,14 @@
  },
  "ivall/xcl": {
   "baseline": false,
-  "changed_at": "2026-11-29T18:55:47Z",
+  "changed_at": "2026-11-30T00:56:54Z",
   "releases": [],
-  "sha": "fe3e1d4d60e54c2df9fedf5d663b9bc5a1df108ec46c80720d0ef5bcfcb4f625",
+  "sha": "5fe88663a989b7745d0bd2dfdd0e422ae1d2d58b38aac7ced7ce137ce8a4cbd9",
   "signals": [
    "<img src=\"assets/readme/status.svg\" width=\"100%\" alt=\"A newer retail game, about 60 % of the way to playable (estimate): ~4 s to its first frame, 30 fps in its menus, ~5 fps in its 3D world, 100 % of its shaders translate\">",
    "Minecraft Preview<br><sub>Microsoft.MinecraftBeta 1.18.3064.0</sub> ✅&nbsp;playable fully playable –",
    "Unicorn Overlord<br><sub>SEGAofAmericaInc.Pa253b0c1Y 1.0.0.6</sub> ✅&nbsp;playable fully playable –",
-   "A newer retail game 🚧&nbsp;≈&nbsp;60&nbsp;%<br><sub>estimate</sub> starts in ~4 s, runs at a steady 30 fps without a crash, shows its menus and goes on past the first one to its settings; fits a 32 GB machine (~15 GB committed in the menus)",
+   "A newer retail game 🚧 its 3D world loads and is visible, with some graphical artifacts; runs at ~5 fps there; on AMD GPUs use the [amd-dev](https://github.com/xcl-dev/xcl/tree/amd-dev) branch unstable; some graphical artifacts",
    "D3D12.X graphics ✅ device, resources and heaps (also placed in title memory), pipelines; the title's graphics command lists – draws, indirect draws, graphics root arguments, barriers, copies, clears – and command lists recorded by console c",
    "to skip startup preparation, or XCL_PREPARE_GRAPHICS=0 to skip optional graphics history.",
    "With XCL_DRED=1, a D3D12 device removal logs GPU breadcrumbs in xcl.log.",
