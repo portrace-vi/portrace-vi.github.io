@@ -39,7 +39,8 @@
    "VICTORY_GPU_TIMING=1 with the above, each list of a submission run and timed on its own; slow lists logged with their slowest commands; a device removal names the list it happened in and lists all its commands",
    "Every build appends unhandled exceptions, panics, and host GPU failures to",
    "For a startup breakpoint (0x80000003), run the diagnostics build with"
-  ]
+  ],
+  "unavailable": 451
  },
  "ProjectLeonida/Leonida": {
   "baseline": false,
@@ -50,11 +51,11 @@
  },
  "R0Y00/Xbox2Windows": {
   "baseline": false,
-  "changed_at": "2026-12-01T11:18:00Z",
+  "changed_at": "2026-12-02T09:11:18Z",
   "releases": [
    "gpu-check-v0.1.0"
   ],
-  "sha": "97541b8d45c16b8c858dc2faf3d9dd6c22d3499aed6956110fd55ea13bc731b6",
+  "sha": "cf784eaba3fdbb8b72a5c5fb3fa8f1d1d68115d9f0373509893eaab412b351a9",
   "signals": [
    "Startup. On an RTX 4060 Laptop, a modified diagnostic EXE with automatic assertion continuation played the intro, displayed readable setup text and reached loading. Startup of the original EXE, main-menu navigation and gameplay remain unver",
    "x64 programs from PE entry A two-record archive reader runs with blast 1.3 decompression under Windows, the PE mapper and the recompiled build. The three agree on output bytes, callback order, completed records, allocations, releases and ex",
@@ -82,11 +83,10 @@
  },
  "ivall/xcl": {
   "baseline": false,
-  "changed_at": "2026-12-01T11:18:00Z",
+  "changed_at": "2026-12-02T09:11:18Z",
   "releases": [],
-  "sha": "6a9843d204e49eda9048ca9b6f638269ea2e939727bffedd6eae40792baa6b05",
+  "sha": "f4262a9a375f44be9dc962dbbf71c47da23e0805e9db97aed1f66b03946dcbf4",
   "signals": [
-   "<img src=\"assets/readme/status.svg\" width=\"100%\" alt=\"A newer retail game, about 60 % of the way to playable (estimate): ~4 s to its first frame, 30 fps in its menus, ~5 fps in its 3D world, 100 % of its shaders translate\">",
    "Minecraft Preview<br><sub>Microsoft.MinecraftBeta 1.18.3064.0</sub> ✅&nbsp;playable fully playable –",
    "Unicorn Overlord<br><sub>SEGAofAmericaInc.Pa253b0c1Y 1.0.0.6</sub> ✅&nbsp;playable fully playable –",
    "A newer retail game 🚧 its 3D world loads and is visible, with some graphical artifacts; runs at ~5 fps there; on AMD GPUs use the [amd-dev](https://github.com/xcl-dev/xcl/tree/amd-dev) branch unstable; some graphical artifacts",
