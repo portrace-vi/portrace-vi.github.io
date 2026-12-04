@@ -79,7 +79,8 @@
    "Startup scalar sign-extend and conditional move Translate [s_sext_i32_i8/i16, s_cmov_b32/b64 and s_cmovk_i32](docs/experiments.md#startup-scalar-sign-extend-and-conditional-move) in the startup shader translator. CPU evaluation only; no Win",
    "Startup compute masked bit count Compare [gfx1013 low- and high-half mask counts](docs/experiments.md#startup-compute-masked-bit-count) across two 32-thread groups on WARP and hardware. ctest --preset dev --no-tests=error -R '^startup_gfx2h",
    "Startup calculated shader branches Resolve [statically proven PC-relative targets](docs/experiments.md#startup-translator-statically-proven-calculated-branches) with source-built CFG and arithmetic controls. No GPU readback yet. python3 -B "
-  ]
+  ],
+  "unavailable": 451
  },
  "ivall/xcl": {
   "baseline": false,
@@ -99,7 +100,8 @@
    "them, with render targets and root arguments), resources.jsonl, pipelines.jsonl, the pipelines'",
    "most GPU time per frame (D3D12.X: GPU times: lines); the times are coarse, fine for ranking.",
    "A coarse sample can miss detail; a non-dark sample does not establish correct rendering or gameplay."
-  ]
+  ],
+  "unavailable": 451
  },
  "rpatty-dev/PercyScarlett": {
   "baseline": false,
